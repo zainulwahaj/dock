@@ -1,0 +1,6 @@
+{
+  "name": "Kali (Codespaces)",
+  "image": "kalilinux/kali-rolling:latest",
+  "remoteUser": "root",
+  "postCreateCommand": "apt-get update && apt-get -y install --no-install-recommends sudo curl git ca-certificates && echo '%sudo ALL=(ALL) NOPASSWD:ALL' >> /etc/sudoers && useradd -m -s /bin/bash vscode && usermod -aG sudo vscode"
+}
